@@ -1,0 +1,1 @@
+{:id :paradise-translator, :name "Paradise Translator", :description "In-app EDN translation studio for Paradise Core, Engines, and Plugins — live preview, placeholder validation, section navigation, and pretty-printed i18n.edn export.", :version "1.1.2", :path "plugin.edn?v=1.1.2", :theme-url "translator.css?v=1.1.2", :external-scripts []}
